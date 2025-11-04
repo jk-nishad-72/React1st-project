@@ -1,0 +1,23 @@
+  Day - 5_&_6 both 
+
+  Day-5 topics 
+// todo projects 
+
+// nanoid ka use for diff id 
+// tasks user se lena or usko print karana using form
+// how to use 2-way binding in different different elements of form 
+   like -> radio , checkbox,select etc and button  
+
+
+
+
+Day-7 topics that is used 
+// how to delete created tasks
+// use of onClick ={}
+// use of filter()
+// how use css // BEM BLOCK elements MODIFIERS 
+// MODULES CSS 
+// use of tailwind 
+
+
+
